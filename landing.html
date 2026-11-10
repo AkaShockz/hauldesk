@@ -6,6 +6,13 @@
   <title>ParseDesk — Job sheets to Excel, daily boards, private ops desks</title>
   <meta name="description" content="Private automation desks for UK ops teams: job sheets to Excel, daily status boards, and delivery run boards. Guide prices — email the project for a real valuation. Deposit only after we agree; full refund if we can’t deliver." />
   <meta name="theme-color" content="#0e0e12" />
+  <!--
+    GO-LIVE FILL-INS (search & replace):
+    - YOUR-DOMAIN.com  → live domain (canonical, og:*, twitter:image, Plausible data-domain)
+    - YOU@EXAMPLE.com  → email
+    - 447XXXXXXXXX / 07XXX XXX XXX → WhatsApp + phone
+    - YOUR-HANDLE in calendly.com/YOUR-HANDLE/parsedesk → your Calendly link
+  -->
   <!-- Replace https://YOUR-DOMAIN.com with your live site URL so WhatsApp / LinkedIn previews resolve. -->
   <link rel="canonical" href="https://YOUR-DOMAIN.com/" />
   <meta property="og:type" content="website" />
@@ -2199,6 +2206,56 @@
       font-size: 0.95rem;
     }
 
+    .reply-line {
+      margin-top: 0.85rem;
+      font-size: 0.9rem;
+      color: rgba(244,245,247,0.55);
+      letter-spacing: 0.01em;
+    }
+    .reply-line-ink {
+      color: var(--mute);
+      margin-top: 0.95rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .btn-ghost-ink {
+      background: transparent;
+      color: var(--ink);
+      border-color: rgba(18,19,24,0.22);
+    }
+    .btn-ghost-ink:hover:not(:disabled) {
+      border-color: var(--ink);
+      background: rgba(18,19,24,0.04);
+    }
+    .close .btn-ghost-ink {
+      color: var(--ink);
+    }
+
+    .about-band {
+      padding: 3.5rem 0;
+      background:
+        radial-gradient(ellipse 42% 55% at 0% 0%, rgba(232,93,4,0.07), transparent 55%),
+        linear-gradient(180deg, rgba(255,255,255,0.45), rgba(255,255,255,0.22));
+      border-top: 1px solid var(--line);
+    }
+    .about-band h2 {
+      font-family: var(--display);
+      font-size: clamp(1.65rem, 3.1vw, 2.2rem);
+      letter-spacing: -0.04em;
+      max-width: 16ch;
+      margin-bottom: 0.55rem;
+    }
+    .about-band .lead {
+      max-width: 48ch;
+      margin-bottom: 0.65rem;
+    }
+    .about-note {
+      color: var(--mute);
+      max-width: 44ch;
+      margin-bottom: 1.15rem;
+      font-size: 0.95rem;
+    }
+
     @media (max-width: 900px) {
       .ba-grid {
         grid-template-columns: 1fr;
@@ -2811,7 +2868,7 @@
         <nav aria-label="Page">
           <a href="#build">What we build</a>
           <a href="#preview">Example</a>
-          <a href="#voices">Voices</a>
+          <a href="#about">About</a>
           <a href="#faq">FAQ</a>
           <a href="#pilot">Price</a>
         </nav>
@@ -2825,6 +2882,7 @@
           <a class="btn btn-primary plausible-event-name=Email+Sample plausible-event-location=Hero" href="mailto:YOU@EXAMPLE.com?subject=ParseDesk%20sample">Email a sample</a>
           <a class="btn btn-wa plausible-event-name=WhatsApp plausible-event-location=Hero" href="https://wa.me/447XXXXXXXXX?text=Hi%20ParseDesk%20%E2%80%94%20I%27ve%20got%20a%20sample" target="_blank" rel="noopener">WhatsApp</a>
         </div>
+        <p class="reply-line">Usually reply the same working day.</p>
       </div>
     </div>
   </header>
@@ -3093,29 +3151,10 @@ VALUE
     </div>
   </section>
 
-  <section id="voices" class="voices-band reveal">
-    <div class="wrap">
-      <p class="kicker">From desks like yours</p>
-      <h2>What ops leads say they want.</h2>
-      <p class="lead">Composite examples for the landing page — not named clients. Real quotes come after your pilot.</p>
-      <div class="voice-list">
-        <figure class="voice">
-          <blockquote>“We still paste from PDFs into Excel every morning. If a desk filled our columns and flagged gaps, we’d buy it.”</blockquote>
-          <figcaption><strong>Ops manager</strong> · Midlands yard desk</figcaption>
-        </figure>
-        <figure class="voice">
-          <blockquote>“I don’t need another platform. I need our delivery windows and missing phones to show up before drivers leave.”</blockquote>
-          <figcaption><strong>Transport lead</strong> · coastal fleet office</figcaption>
-        </figure>
-        <figure class="voice">
-          <blockquote>“Chase lists die in inboxes. A board with owner, due date, and overdue flags would save us half a day a week.”</blockquote>
-          <figcaption><strong>Accounts supervisor</strong> · hire &amp; plant admin</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
   <section id="outcomes" class="outcomes reveal">
+    <div class="wrap">
+      <p class="kicker">What changes</p>
+      <h2>Less retyping. Clearer mornings.</h2>
       <p class="lead">You keep your formats. We build the desk that fills them — private, on your machine or hosted.</p>
       <ul class="outcome-lines">
         <li>
@@ -3180,6 +3219,16 @@ VALUE
           <li><strong>Stock counts</strong> — recount flags overnight</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-band reveal">
+    <div class="wrap">
+      <p class="kicker">About</p>
+      <h2>A small UK shop. Built for ops desks.</h2>
+      <p class="lead">ParseDesk is a small team focused on private automation desks — Excel, reports, delivery boards, and related custom work. No big platform. No sales theatre. You send a sample; we quote from the brief and build what you asked for.</p>
+      <p class="about-note">If you need a call first, book a slot — or email / WhatsApp a sample the same day.</p>
+      <a class="btn btn-ink plausible-event-name=Book+Call plausible-event-location=About" href="https://calendly.com/YOUR-HANDLE/parsedesk" target="_blank" rel="noopener">Book a call</a>
     </div>
   </section>
 
@@ -3322,14 +3371,17 @@ VALUE
       <div class="cta-row">
         <a class="btn btn-primary plausible-event-name=Email+Sample plausible-event-location=Contact" href="mailto:YOU@EXAMPLE.com?subject=ParseDesk%20sample" style="color:#1a0a00">Email a sample</a>
         <a class="btn btn-wa plausible-event-name=WhatsApp plausible-event-location=Contact" href="https://wa.me/447XXXXXXXXX?text=Hi%20ParseDesk%20%E2%80%94%20I%27ve%20got%20a%20sample" target="_blank" rel="noopener">WhatsApp us</a>
-        <a class="btn btn-ink plausible-event-name=Call plausible-event-location=Contact" href="tel:+447XXXXXXXXX">Call 07XXX XXX XXX</a>
+        <a class="btn btn-ink plausible-event-name=Book+Call plausible-event-location=Contact" href="https://calendly.com/YOUR-HANDLE/parsedesk" target="_blank" rel="noopener">Book a call</a>
+        <a class="btn btn-ghost-ink plausible-event-name=Call plausible-event-location=Contact" href="tel:+447XXXXXXXXX">Call 07XXX XXX XXX</a>
       </div>
+      <p class="reply-line reply-line-ink">Usually reply the same working day.</p>
       <p class="contact-channels">
         <span><strong>WhatsApp</strong> · <a href="https://wa.me/447XXXXXXXXX?text=Hi%20ParseDesk%20%E2%80%94%20I%27ve%20got%20a%20sample" target="_blank" rel="noopener">Message now</a></span>
         <span><strong>Phone</strong> · <a href="tel:+447XXXXXXXXX">07XXX XXX XXX</a></span>
         <span><strong>Email</strong> · <a href="mailto:YOU@EXAMPLE.com">YOU@EXAMPLE.com</a></span>
+        <span><strong>Book</strong> · <a href="https://calendly.com/YOUR-HANDLE/parsedesk" target="_blank" rel="noopener">Calendly</a></span>
       </p>
-      <p class="trust-line">Prefer WhatsApp or a quick call if email’s slow · real valuation before any deposit · full refund if we can’t build it · hosting from £49/mo when you want it live.</p>
+      <p class="trust-line">Prefer WhatsApp, a quick call, or a booked slot if email’s slow · real valuation before any deposit · full refund if we can’t build it · hosting from £49/mo when you want it live.</p>
     </div>
   </section>
 
@@ -3351,7 +3403,7 @@ VALUE
 
   <div class="sticky-cta" id="sticky-cta" hidden>
     <div class="sticky-cta-inner">
-      <p class="sticky-cta-copy"><strong>Got a sample?</strong> Free sort the same week.</p>
+      <p class="sticky-cta-copy"><strong>Got a sample?</strong> Same-day reply · free sort the same week.</p>
       <div class="sticky-cta-actions">
         <a class="btn btn-primary btn-sm plausible-event-name=Email+Sample plausible-event-location=Sticky+Bar" href="mailto:YOU@EXAMPLE.com?subject=ParseDesk%20sample">Email</a>
         <a class="btn btn-wa btn-sm plausible-event-name=WhatsApp plausible-event-location=Sticky+Bar" href="https://wa.me/447XXXXXXXXX?text=Hi%20ParseDesk%20%E2%80%94%20I%27ve%20got%20a%20sample" target="_blank" rel="noopener">WhatsApp</a>
